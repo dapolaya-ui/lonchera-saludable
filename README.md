@@ -10,7 +10,7 @@ Necesita Python 3.9 o superior. No hay que instalar paquetes.
 
 ```bash
 python main.py            # menú para padres de familia
-python main.py --demo     # ejemplos sin pedir datos
+
 ```
 
 ## Cómo se usa
